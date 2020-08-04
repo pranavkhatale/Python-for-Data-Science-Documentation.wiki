@@ -1,5 +1,5 @@
 # **Welcome to the _Python-for-Data-Science-Documentation_ wiki!**
-![](https://www.python.org/)
+![](https://www.python.org/static/img/python-logo@2x.png)
 
 > In this repository Python required for Data Science is documented, it's helpful to beginners. In the complete repository, the documentation is completed in 5 Modules. This repository is still under construction.
 
