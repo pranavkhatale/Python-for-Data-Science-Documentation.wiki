@@ -1,7 +1,8 @@
-# **Welcome to the Python-for-Data-Science-Documentation wiki!**
+# **Welcome to the _Python-for-Data-Science-Documentation_ wiki!**
 
-In this repository Python required for Data Science is documented, it's helpful to beginners. In the complete repository, the documentation is completed in 5 Modules. This repository is still not completed. 
-The topics covered in this repository **"Python for Data Science"** are as follows :
+> In this repository Python required for Data Science is documented, it's helpful to beginners. In the complete repository, the documentation is completed in 5 Modules. This repository is still under construction.
+
+> The topics covered in this repository **"Python for Data Science"** are as follows :
 
 ## Module 1: **_Python Basics_**
 * Types of Python Data, Expressions, Variables, and String Operations
