@@ -5,7 +5,7 @@
 
 > In this repository Python required for Data Science is documented and still under construction. It's helpful to beginners. All the documentation is completed in 5 Modules. If you found any bug or mistake in the repository inform me.
 
-> The topics covered in this repository **"Python for Data Science"** are as follows :
+> The topics covered in this repository **"Python-for-Data-Science-Documentation"** are as follows :
 
 ## Module 1: **_Python Basics_**
 * Types of Python Data, Expressions, Variables, and String Operations
