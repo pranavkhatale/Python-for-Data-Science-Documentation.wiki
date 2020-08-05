@@ -1,4 +1,4 @@
-# **Welcome to the _Python-for-Data-Science-Documentation_ wiki!**
+# **Welcome to the _Python-for-Data-Science-Documentation_ Wiki!**
 ![](https://www.python.org/static/img/python-logo@2x.png)
 
 > Welcome! Are you completely new to programming? If not then I presume you will be looking for information about why and how to get started with Python for Data Science. Fortunately, an experienced programmer in any programming language (whatever it may be) can pick up Python very quickly. It's also easy for beginners to use and learn, so jump in!
