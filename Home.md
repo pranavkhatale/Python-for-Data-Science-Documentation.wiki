@@ -19,7 +19,7 @@
 * Lists, Tuples in Python, Sets, and Dictionaries
   1. PY0101EN-2-1-Tuples.ipynb
   2. PY0101EN-2-2-Lists.ipynb
-  3. PY0101EN-2-2-Lists.ipynb
+  3. PY0101EN-2-3-Sets.ipynb
   4. PY0101EN-2-4-Dictionaries.ipynb
 
 ***
