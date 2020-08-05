@@ -7,15 +7,14 @@
 
 > The topics covered in this repository **"Python-for-Data-Science-Documentation"** are as follows :
 
-## Module 1: **_Python Basics_**
+### Module 1: **_Python Basics_**
 * Types of Python Data, Expressions, Variables, and String Operations
   1. PY0101EN-1-1-Types.ipynb
   2. PY0101EN-1-2-Strings.ipynb
 
 ***
 
-
-## Module 2: **_Python Data Structures_**
+### Module 2: **_Python Data Structures_**
 * Lists, Tuples in Python, Sets, and Dictionaries
   1. PY0101EN-2-1-Tuples.ipynb
   2. PY0101EN-2-2-Lists.ipynb
@@ -24,8 +23,7 @@
 
 ***
 
-
-## Module 3: **_Python Programming Fundamentals_**
+### Module 3: **_Python Programming Fundamentals_**
 * Conditions, Branching, Loops, Functions, Objects, and Classes
   1. PY0101EN-3-1-Conditions.ipynb
   2. PY0101EN-3-2-Loops.ipynb
